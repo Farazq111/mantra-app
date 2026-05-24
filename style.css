@@ -1,0 +1,23 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #1a251c; /* Ya aap image background bhi laga sakte hain */
+    color: #ffcc00;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.mantra-container {
+    text-align: center;
+    border: 2px solid #ffcc00;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    box-shadow: 0 0 20px #ffcc00;
+}
+.symbol { font-size: 50px; margin-bottom: 10px; }
+h1 { font-size: 36px; color: #ffcc00; }
+.mantra-text { font-size: 22px; color: #ffffff; margin: 15px 0; }
+.footer { margin-top: 20px; font-size: 16px; font-style: italic; }
